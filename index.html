@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<div class="wapper"><h1>Password Generator</h1>
+<div class="displayCon"> <input readonly placeholder="password" class="Display" data-passworddisplay> <button class="copybtn"><span class="copyshow" data-copymsg></span>
+     <img src="copy-svgrepo-com.svg"  id="copy" width="25" height="25">
+ </button>
+
+</div>
+
+
+
+<div class="input"> <div class="Length"><p>Password Length</p>
+<p data-lenghtNumber> 0</p> </div> 
+
+<div> <input type="range" min="1" max="20" class="slider" step="1"> </div>
+<div class="check"><input type="checkbox" id="UpperCase"><label for="UpperCase">Include UpperCase</label></div>
+<div class="check"><input type="checkbox" id="LowerCase"><label for="LowerCase">Include LowerCase</label></div>
+<div class="check"><input type="checkbox" id="Number"><label for="Number">Include Number</label></div>
+<div class="check"><input type="checkbox" id="Symbol"><label for="Symbol">Include Symbol</label></div>
+
+
+<!-- strength -->
+ <div class="strength"><p>Strength</p> 
+    <div class="indicator" data-indicator=""></div>
+
+
+</div>
+
+<div> <button class="Generator">Generator Password </button></div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
